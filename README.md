@@ -3,7 +3,7 @@
 ## Create
 
 ```
-npx create-docusaurus@latest my-website classic
+npx create-docusaurus@latest docusaurus-portfolio classic
 ```
 
 ## Start dev server
