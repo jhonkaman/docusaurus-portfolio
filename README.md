@@ -1,11 +1,5 @@
 # Docusaurus Portfolio Project
 
-## Create
-
-```
-npx create-docusaurus@latest docusaurus-portfolio classic
-```
-
 ## Start dev server
 
 ```
@@ -22,4 +16,12 @@ npm run build
 
 ```
 npm run serve
+```
+
+## Create
+
+This is the command for recreating this project.
+
+```
+npx create-docusaurus@latest docusaurus-portfolio classic
 ```
